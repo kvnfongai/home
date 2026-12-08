@@ -13,23 +13,12 @@
       margin: 48px auto;
       padding: 0 20px;
     }
-    h1 {
-      font-size: 1.75rem;
-      margin-bottom: 0.25rem;
-    }
-    .updated {
-      color: #6b7280;
-      font-size: 0.9rem;
-      margin-bottom: 2rem;
-    }
-    h2 {
-      font-size: 1.15rem;
-      margin-top: 1.75rem;
-      margin-bottom: 0.5rem;
-    }
-    p, li {
-      font-size: 1rem;
-    }
+    h1 { font-size: 1.75rem; margin-bottom: 0.25rem; }
+    .updated { color: #6b7280; font-size: 0.9rem; margin-bottom: 2rem; }
+    h2 { font-size: 1.15rem; margin-top: 1.75rem; margin-bottom: 0.5rem; }
+    p, li { font-size: 1rem; }
+    a { color: #2563eb; text-decoration: none; }
+    a:hover { text-decoration: underline; }
   </style>
 </head>
 <body>
@@ -37,46 +26,86 @@
   <p class="updated">Last updated: December 8, 2026</p>
 
   <p>
-    This website is used to host application and privacy documentation for a personal, self-hosted instance of
-    <strong>Hermes Agent</strong>.
+    This Privacy Policy describes how <strong>Hermes Agent</strong> — a personal, self-hosted automation
+    application — handles information, including information received from Google APIs. Hermes Agent is operated
+    strictly for personal automation and workflow management by its owner. It is not a public or commercial
+    service and is not offered to third parties.
   </p>
 
   <h2>1. Purpose and Scope</h2>
   <p>
-    This application is operated strictly for personal automation and workflow management by its owner. It is not a
-    public or commercial service.
+    Hermes Agent exists to automate the owner's own productivity and workflow tasks. It is a single-user,
+    self-hosted application. This policy explains what data the application can access, why, how it is used,
+    where it is stored, and how the owner can control or revoke that access.
   </p>
 
-  <h2>2. Google User Data Accessed</h2>
+  <h2>2. Information Accessed</h2>
   <p>
-    When authorized via Google OAuth, Hermes Agent accesses only the Google account scopes explicitly approved by the
-    owner (such as Gmail, Google Calendar, Google Drive, or Google Contacts) solely to execute owner-initiated
-    commands and automations.
+    When the owner authorizes Hermes Agent via Google OAuth, the application can access only the Google scopes
+    explicitly approved by the owner. These may include:
+  </p>
+  <ul>
+    <li><strong>Gmail</strong> — reading and sending email to run email triage, drafting, and notification automations.</li>
+    <li><strong>Google Calendar</strong> — viewing and managing calendar events for scheduling and reminders.</li>
+    <li><strong>Google Drive</strong> — accessing files the owner directs the application to read or organize.</li>
+    <li><strong>Google Contacts</strong> — looking up contact details for owner-initiated communication.</li>
+  </ul>
+  <p>
+    Hermes Agent requests the minimum access needed to perform the owner's own instructions. It does not collect
+    information beyond the scopes the owner has granted.
   </p>
 
-  <h2>3. Data Storage and Processing</h2>
+  <h2>3. How Information Is Used</h2>
+  <p>
+    Google user data accessed by Hermes Agent is used solely to execute owner-initiated commands and automations —
+    for example, drafting or sending an email the owner requested, reading a calendar to surface upcoming events,
+    or retrieving a file the owner asked to be processed. The data is not used for advertising, profiling, or any
+    purpose unrelated to the owner's own instructions.
+  </p>
+
+  <h2>4. Data Storage and Processing</h2>
   <ul>
     <li>All OAuth tokens and retrieved data are processed and stored locally on the owner's private hardware.</li>
-    <li>No Google user data is transmitted to, stored on, or processed by external third-party servers operated by this site.</li>
+    <li>No Google user data is transmitted to, stored on, or processed by any external third-party server operated by this site.</li>
+    <li>This website itself does not run analytics, set tracking cookies, or collect personal information from visitors.</li>
   </ul>
 
-  <h2>4. Data Sharing and Disclosure</h2>
+  <h2>5. Data Sharing and Disclosure</h2>
   <p>
-    Google user data is never sold, rented, shared, or disclosed to any third parties.
+    Google user data is never sold, rented, shared, or disclosed to any third parties. Because the application is
+    self-hosted and single-user, no other party receives the owner's Google data.
   </p>
 
-  <h2>5. Data Retention and Revocation</h2>
+  <h2>6. Data Retention</h2>
   <p>
-    Access tokens and cached data remain only on the owner's local system and can be deleted at any time. You can also
-    revoke Hermes Agent's access to your Google account at any time via your
+    Access tokens and cached data remain only on the owner's local system for as long as the owner keeps them. The
+    owner may delete any stored data at any time. When the owner revokes access (see below), the application loses
+    the ability to retrieve further data.
+  </p>
+
+  <h2>7. Your Rights and Control</h2>
+  <p>
+    The owner controls all access. Hermes Agent's access to a Google account can be revoked at any time through the
     <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Permissions</a>
-    page.
+    page, which removes the application's granted scopes and stops further data access immediately.
   </p>
 
-  <h2>6. Contact</h2>
+  <h2>8. Compliance</h2>
   <p>
-    For questions regarding this personal application, contact the site owner via the developer contact email listed on
-    the Google OAuth consent screen.
+    Hermes Agent's use and transfer of information received from Google APIs complies with the
+    <a href="https://developers.google.com/terms" target="_blank" rel="noopener noreferrer">Google APIs Terms of Service</a>
+    and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+  </p>
+
+  <h2>9. Changes to This Policy</h2>
+  <p>
+    Updates to this Privacy Policy will be posted on this page with a revised "Last updated" date.
+  </p>
+
+  <h2>10. Contact</h2>
+  <p>
+    For questions regarding this personal application, contact the owner at
+    <a href="mailto:kvnfong.ai@gmail.com">kvnfong.ai@gmail.com</a>.
   </p>
 </body>
 </html>
