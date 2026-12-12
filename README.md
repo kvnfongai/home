@@ -8,4 +8,4 @@ AI automation assistant.
 - Terms of Service: `terms.html`
 
 This repository is published via GitHub Pages at
-`https://kvnfongai.github.io/home/`.
+`https://kvnfongai.github.io/`.
