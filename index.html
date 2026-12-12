@@ -4,16 +4,20 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Hermes Agent — Personal AI Automation Assistant</title>
-  <meta name="description" content="Hermes Agent is a personal, self-hosted AI automation assistant. This site hosts the application's public homepage, privacy policy, and terms of service." />
-
-  <!-- ============================================================
-       GOOGLE SEARCH CONSOLE DOMAIN VERIFICATION
-       After you add the property in Search Console, Google gives you a
-       tag like:  <meta name="google-site-verification" content="XXXX">
-       Uncomment the line below and paste your code, then commit + push.
-       ============================================================ -->
-  <!-- <meta name="google-site-verification" content="PASTE_YOUR_CODE_HERE" /> -->
-
+  <meta name="description" content="Hermes Agent is a personal, self-hosted AI automation assistant. Official homepage, privacy policy, and terms of service." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Hermes Agent",
+    "applicationCategory": "ProductivityApplication",
+    "operatingSystem": "Self-hosted (cross-platform)",
+    "description": "Hermes Agent is a personal, self-hosted AI automation assistant that carries out its owner's own instructions for email triage, calendar management, file organization, and contact lookup.",
+    "url": "https://kvnfongai.github.io/",
+    "privacyPolicy": "https://kvnfongai.github.io/privacy.html",
+    "termsOfService": "https://kvnfongai.github.io/terms.html"
+  }
+  </script>
   <style>
     :root { color-scheme: light; }
     body {
@@ -51,21 +55,23 @@
 
   <main>
     <section>
-      <h2>What is Hermes Agent?</h2>
+      <h2>Purpose of this application</h2>
       <p>
-        <strong>Hermes Agent</strong> is a self-hosted, personal automation assistant operated by a single
-        owner for their own productivity and workflow management. It is not a public, commercial, or
+        <strong>Hermes Agent</strong> is a self-hosted, single-user automation assistant operated by its owner
+        for personal productivity and workflow management. The purpose of Hermes Agent is to carry out the
+        owner's own instructions: triaging and drafting email, checking and managing calendar events,
+        locating and organizing files, and looking up contact details. It is not a public, commercial, or
         multi-tenant service, and it is not offered to third parties.
       </p>
       <p>
-        This website is the official public homepage for the application. It exists so that anyone can review
-        what Hermes Agent is, why it requests access to Google services, and how user data is handled — without
-        needing to log in or install anything.
+        This website is the official public homepage for the application. It is freely accessible without
+        login and exists so that anyone can review what Hermes Agent is, why it requests access to Google
+        services, and how data is handled.
       </p>
     </section>
 
     <section>
-      <h2>Why Hermes Agent requests access to your Google data</h2>
+      <h2>How Hermes Agent uses your Google data</h2>
       <p>
         When the owner authorizes Hermes Agent through Google OAuth, the application requests only the specific
         Google scopes the owner approves. Each scope is used solely to carry out owner-initiated commands and
@@ -78,18 +84,31 @@
         <p class="scope"><strong>Google Contacts</strong> — look up contact details for owner-initiated communication.</p>
       </div>
       <p>
-        All retrieved data is processed and stored only on the owner's own private hardware. No Google user data
-        is transmitted to, stored on, or processed by any third-party server operated by this site.
+        Hermes Agent requests the minimum access needed to perform the owner's own instructions. Retrieved data
+        is processed and stored only on infrastructure controlled by the application's owner. No Google user
+        data is sold or shared with third parties for advertising or any unrelated purpose.
       </p>
     </section>
 
     <section>
+      <h2>Policy compliance</h2>
+      <div class="card">
+        <p>
+          <strong>Limited Use disclosure.</strong> Hermes Agent's use and transfer of information received from
+          Google APIs adheres to the <a href="https://developers.google.com/terms" target="_blank" rel="noopener noreferrer">Google APIs Terms of Service</a>
+          and the <a href="https://www.google.com/intl/en/policies/privacy/" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>,
+          including the Limited Use requirements of the Google API Services User Data Policy.
+        </p>
+        <p>
+          <strong>No AI NCII.</strong> Hermes Agent does not use Google APIs or any Google user data to create,
+          generate, edit, or produce AI-generated non-consensual intimate imagery (NCII). The application is not
+          designed or used for any such purpose, and its Terms of Service prohibit it.
+        </p>
+      </div>
+    </section>
+
+    <section>
       <h2>Privacy and Terms</h2>
-      <p>
-        Hermes Agent handles data in accordance with the
-        <a href="https://developers.google.com/terms" target="_blank" rel="noopener noreferrer">Google APIs Terms of Service</a>
-        and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
-      </p>
       <p class="doclinks">
         <a href="./privacy.html">Privacy Policy</a>
         <a href="./terms.html">Terms of Service</a>
